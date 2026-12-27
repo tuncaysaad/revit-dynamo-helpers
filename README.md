@@ -12,7 +12,7 @@ They come from day-to-day architectural and site-plan work, and mostly wrap Revi
 ## Quick start
 
 1. Create `C:\RevitScripts` and copy `revit_helpers.py` into it.
-2. Copy `examples/list_sheets.py` there as `run.py`. This example is read-only.
+2. Copy `list_sheets.py` there as `run.py`. This example is read-only.
 3. In Revit, open a project, then open `run_script.dyn` in Dynamo and press **Run**.
 4. To run something else, edit `run.py`, then close and reopen the graph and press **Run** again.
 
